@@ -21,7 +21,8 @@ Instructora: Margoth Lorena Martinez Diaz.
 
 ### 01. Informe documental
 - [Informe Documental del Proyecto Formativo, Sprints 0 a 3 (PDF)](01-informe-documental/Informe_Documental_ALERIX.pdf)
-- [Presentación final del proyecto (PDF)](01-informe-documental/Presentacion_ALERIX.pdf)
+- [Presentación resumida del proyecto (PDF)](01-informe-documental/Presentacion_ALERIX.pdf)
+- [Presentación completa del informe, por integrante (PDF)](01-informe-documental/Presentacion_ALERIX_completa.pdf)
 
 ### 02. Documento del proyecto
 - [Documento del proyecto ALERIX (PDF)](02-documento-del-proyecto/Documento_Proyecto_ALERIX.pdf): requerimientos, casos de uso, diagramas UML, modelo entidad-relación, diccionario de datos y plan de calidad.
