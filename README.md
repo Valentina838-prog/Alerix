@@ -21,7 +21,7 @@ Instructora: Margoth Lorena Martinez Diaz.
 
 ### 01. Informe documental
 - [Informe Documental del Proyecto Formativo, Sprints 0 a 3 (PDF)](01-informe-documental/Informe_Documental_ALERIX.pdf)
-- [Presentación resumida del proyecto (PDF)](01-informe-documental/Presentacion_ALERIX.pdf)
+- [Presentación para la sustentación, 20 minutos (PDF)](01-informe-documental/Presentacion_ALERIX_exposicion.pdf)
 - [Presentación completa del informe, por integrante (PDF)](01-informe-documental/Presentacion_ALERIX_completa.pdf)
 
 ### 02. Documento del proyecto
@@ -55,7 +55,7 @@ Instructora: Margoth Lorena Martinez Diaz.
 - El modelo relacional, la normalización, el diccionario de datos y la relación entre requerimientos y tablas están en el informe documental (fase de Desarrollo).
 
 ### 08. Versiones anteriores
-- [Informes de los Sprints 1 y 2](08-versiones-anteriores)
+- [Informes de los Sprints 1 y 2 y presentación resumida de 12 diapositivas](08-versiones-anteriores)
 
 ## Sprints de la actividad
 
