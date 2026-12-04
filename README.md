@@ -21,6 +21,8 @@ Instructora: Margoth Lorena Martinez Diaz.
 
 ### 01. Informe documental
 - [Informe Documental del Proyecto Formativo, Sprints 0 a 3 (PDF)](01-informe-documental/Informe_Documental_ALERIX.pdf)
+- [Matrices de trazabilidad, responsabilidades y control de entregables (PDF)](01-informe-documental/Matrices_ALERIX.pdf)
+- [Diccionario de datos (PDF)](01-informe-documental/Diccionario_de_Datos_ALERIX.pdf)
 - [Presentación para la sustentación, 20 minutos (PDF)](01-informe-documental/Presentacion_ALERIX_exposicion.pdf)
 - [Presentación completa del informe, por integrante (PDF)](01-informe-documental/Presentacion_ALERIX_completa.pdf)
 
