@@ -20,7 +20,7 @@ Instructora: Margoth Lorena Martinez Diaz.
 ## Contenido del repositorio
 
 ### 01. Informe documental
-- [Informe Documental del Proyecto Formativo, Sprints 0 a 2 (PDF)](01-informe-documental/Informe_Documental_ALERIX_Sprint2.pdf)
+- [Informe Documental del Proyecto Formativo, Sprints 0 a 3 (PDF)](01-informe-documental/Informe_Documental_ALERIX.pdf)
 
 ### 02. Documento del proyecto
 - [Documento del proyecto ALERIX (PDF)](02-documento-del-proyecto/Documento_Proyecto_ALERIX.pdf): requerimientos, casos de uso, diagramas UML, modelo entidad-relación, diccionario de datos y plan de calidad.
@@ -46,10 +46,14 @@ Instructora: Margoth Lorena Martinez Diaz.
 - [Identidad visual: imagotipo, colores y manual de marca](06-diseno/marca)
 
 ### 07. Base de datos
-- MER, modelo relacional, normalización, diccionario de datos, integridad y script DDL (Sprint 3).
+- [Script DDL de la base de datos (MySQL 8.4)](07-base-de-datos/alerix_ddl.sql): 23 tablas con sus llaves, relaciones, reglas CHECK e índices.
+- [Datos de ejemplo](07-base-de-datos/alerix_datos_ejemplo.sql): registros ficticios para probar las relaciones.
+- [Diagramas del modelo entidad-relación](07-base-de-datos/diagramas-mer): vista general y una vista por módulo.
+- [Capturas de la base de datos en MySQL Workbench](07-base-de-datos/capturas-mysql-workbench): tablas, estructura, llaves foráneas, consultas y pruebas de integridad.
+- El modelo relacional, la normalización, el diccionario de datos y la relación entre requerimientos y tablas están en el informe documental (fase de Desarrollo).
 
 ### 08. Versiones anteriores
-- [Informe del Sprint 1](08-versiones-anteriores)
+- [Informes de los Sprints 1 y 2](08-versiones-anteriores)
 
 ## Sprints de la actividad
 
